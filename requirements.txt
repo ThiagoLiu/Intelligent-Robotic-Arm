@@ -1,0 +1,9 @@
+mujoco>=3.2
+numpy
+scipy
+matplotlib
+pillow
+# 仅转换网格时需要（tools/convert_meshes.py）
+trimesh
+pycollada
+coacd

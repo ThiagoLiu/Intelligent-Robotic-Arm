@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 厂商原始文件（体积大，按 README 从官方下载；仿真只用 assets/cs620 里转换好的网格）
+Elite_Robots_CS_ROS2_Description-humble/
+Elite_Robots_CS_ROS2_Description-humble.zip
+*.STEP
+*.step

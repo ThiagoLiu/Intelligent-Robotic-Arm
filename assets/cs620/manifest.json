@@ -1,0 +1,202 @@
+{
+ "base": {
+  "visual": [
+   {
+    "file": "base_0.stl",
+    "rgb": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   }
+  ],
+  "collision": [
+   "base_0.stl",
+   "base_1.stl",
+   "base_2.stl",
+   "base_3.stl",
+   "base_4.stl",
+   "base_5.stl",
+   "base_6.stl",
+   "base_7.stl"
+  ]
+ },
+ "shoulder": {
+  "visual": [
+   {
+    "file": "shoulder_0.stl",
+    "rgb": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "file": "shoulder_1.stl",
+    "rgb": [
+     0.12,
+     0.16,
+     0.3
+    ]
+   }
+  ],
+  "collision": [
+   "shoulder_0.stl",
+   "shoulder_1.stl",
+   "shoulder_2.stl",
+   "shoulder_3.stl",
+   "shoulder_4.stl",
+   "shoulder_5.stl",
+   "shoulder_6.stl",
+   "shoulder_7.stl"
+  ]
+ },
+ "upperarm": {
+  "visual": [
+   {
+    "file": "upperarm_0.stl",
+    "rgb": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "file": "upperarm_1.stl",
+    "rgb": [
+     0.12,
+     0.16,
+     0.3
+    ]
+   },
+   {
+    "file": "upperarm_2.stl",
+    "rgb": [
+     0.82,
+     0.82,
+     0.82
+    ]
+   }
+  ],
+  "collision": [
+   "upperarm_0.stl",
+   "upperarm_1.stl",
+   "upperarm_2.stl"
+  ]
+ },
+ "forearm": {
+  "visual": [
+   {
+    "file": "forearm_0.stl",
+    "rgb": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "file": "forearm_1.stl",
+    "rgb": [
+     0.12,
+     0.16,
+     0.3
+    ]
+   },
+   {
+    "file": "forearm_2.stl",
+    "rgb": [
+     0.82,
+     0.82,
+     0.82
+    ]
+   }
+  ],
+  "collision": [
+   "forearm_0.stl",
+   "forearm_1.stl",
+   "forearm_2.stl"
+  ]
+ },
+ "wrist1": {
+  "visual": [
+   {
+    "file": "wrist1_0.stl",
+    "rgb": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "file": "wrist1_1.stl",
+    "rgb": [
+     0.12,
+     0.16,
+     0.3
+    ]
+   }
+  ],
+  "collision": [
+   "wrist1_0.stl",
+   "wrist1_1.stl",
+   "wrist1_2.stl",
+   "wrist1_3.stl",
+   "wrist1_4.stl",
+   "wrist1_5.stl",
+   "wrist1_6.stl",
+   "wrist1_7.stl"
+  ]
+ },
+ "wrist2": {
+  "visual": [
+   {
+    "file": "wrist2_0.stl",
+    "rgb": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "file": "wrist2_1.stl",
+    "rgb": [
+     0.12,
+     0.16,
+     0.3
+    ]
+   }
+  ],
+  "collision": [
+   "wrist2_0.stl",
+   "wrist2_1.stl",
+   "wrist2_2.stl",
+   "wrist2_3.stl",
+   "wrist2_4.stl",
+   "wrist2_5.stl",
+   "wrist2_6.stl",
+   "wrist2_7.stl"
+  ]
+ },
+ "wrist3": {
+  "visual": [
+   {
+    "file": "wrist3_0.stl",
+    "rgb": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   }
+  ],
+  "collision": [
+   "wrist3_0.stl",
+   "wrist3_1.stl",
+   "wrist3_2.stl",
+   "wrist3_3.stl",
+   "wrist3_4.stl",
+   "wrist3_5.stl",
+   "wrist3_6.stl",
+   "wrist3_7.stl"
+  ]
+ }
+}
